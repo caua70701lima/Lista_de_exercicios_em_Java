@@ -16,4 +16,11 @@ public class Produto {
     public String exibirProduto(){
         return this.nome + " - " + this.preco + " - " + this.quantidade + " Valor em estoque" + this.calcularEstoque();
     }
+
+    public static void main() {
+        Produto mouse = new Produto("Deluxe M900 Mini Pro", 270.00, 5);
+        mouse.exibirProduto();
+        Produto fone = new Produto("KZ EDX PRO", 75.00, 12);
+        mouse.exibirProduto();
+    }
 }
